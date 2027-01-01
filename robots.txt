@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seo-king-of-india.vercel.app/sitemap.xml
